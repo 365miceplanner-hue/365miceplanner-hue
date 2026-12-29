@@ -25,5 +25,5 @@
 
 - Instagram — [@celebrity_kwon](https://www.instagram.com/celebrity_kwon/) · [@boom.before50](https://www.instagram.com/boom.before50/)
 - Threads — [@boom.before50](https://www.threads.net/@boom.before50)
-- YouTube — [FIFTY PICK](https://www.youtube.com/@boombefore50)
+- YouTube — [FIFTY PICK](https://www.youtube.com/@boombefore50) · [K-Vibe Station](https://www.youtube.com/@K_Vibe_Station)
 - TikTok — [@kvibe.station](https://www.tiktok.com/@kvibe.station)
